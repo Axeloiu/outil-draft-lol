@@ -1,4 +1,4 @@
-# Mise à jour automatique du 23/11/2026 13:21 UTC
+# Mise à jour automatique du 30/11/2026 14:06 UTC
 
 Catalogue des objets : Data Dragon 16.23.1, 253 objets.
 
@@ -44,7 +44,7 @@ Node.js v20.20.2
 
 
 ## Objets
-Effet des objets sur les parties test : gain +0.00697 (IC95 bas +0.00665) sur 599780 joueurs.
+Effet des objets sur les parties test : gain +0.00696 (IC95 bas +0.00665) sur 599740 joueurs.
 → objets mis à jour.
 
 ## Site
